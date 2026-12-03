@@ -27,8 +27,8 @@ You can't secure what you haven't checked. A baseline shows what licenses, users
 Opened a private browser window, went to myapps.microsoft.com and entered a user's email. The custom background, logo and text appeared.
 
 ## Evidence
-![Branded sign-in page](branding-signin.png)
-![My Apps with company logo](myapps-dashboard.png)
+![Branded sign-in page](screenshot/branding-signin.png)
+![My Apps with company logo](screenshot/myapps-dashboard.png)
 
 ## Decisions and follow-ups
 - **Entra Connect:** leftover setting with no synced users. I left it in place until the hybrid identity phase (Phase 6).
