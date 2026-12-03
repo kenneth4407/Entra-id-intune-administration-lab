@@ -1,1 +1,46 @@
-# Entra-id-intune-administration-lab
+# Microsoft Entra ID + Intune Administration Lab
+
+Hands-on identity and device administration project for **Smakonnect Tech Innovation**, a fictional 60-person tech company. I am the company's new Identity & Endpoint Administrator.
+
+This project also covers every skill in the **SC-300: Microsoft Identity and Access Administrator** exam.
+
+## The company
+
+| Department | Staff | Devices |
+| --- | --- | --- |
+| Executives | 4 | Company laptops + personal phones |
+| Finance | 8 | Company laptops |
+| Sales | 15 | Laptops + personal phones (BYOD) |
+| Field Operations | 25 | Shared PCs + rugged Android tablets |
+| IT | 3 | Admin laptops |
+| Contractors & partners | 5 guests | Their own devices |
+
+## What I am building
+
+- **Part A – Identity (Microsoft Entra ID, SC-300):** users and groups, MFA and passkeys, Conditional Access, PIM, access reviews, app SSO, guests, hybrid identity, Global Secure Access, monitoring
+- **Part B – Devices (Microsoft Intune):** Autopilot, compliance, configuration, app deployment, BYOD app protection
+- **Part C – Operations:** PowerShell + Microsoft Graph automation, helpdesk tickets
+
+## Labs
+
+| Phase | Topic | Status |
+| --- | --- | --- |
+| 0 | Setup: tenant baseline, branding, naming standards | In progress |
+| 1 | Identity foundation | Not started |
+| 2 | Secure sign-in | Not started |
+| 3 | Conditional Access + ID Protection | Not started |
+| 4 | Privileged access (PIM) | Not started |
+| 5 | Apps, workload identities, guests | Not started |
+| 6 | Hybrid identity | Not started |
+| 7 | Global Secure Access + Defender for Cloud Apps | Not started |
+| 8 | Monitoring + SC-300 exam | Not started |
+| 9 | Intune foundation | Not started |
+| 10 | Apps and BYOD | Not started |
+| 11 | Zero Trust + device operations | Not started |
+| 12 | Automation | Not started |
+| 13 | Helpdesk tickets | Not started |
+
+## Certifications
+
+- SC-300 (in progress)
+- AZ-104 (studied)
