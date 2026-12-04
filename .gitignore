@@ -1,0 +1,8 @@
+# Never upload real user lists, exports or secrets
+*.csv
+*.pfx
+*.cer
+*.key
+*.env
+secrets/
+exports/
