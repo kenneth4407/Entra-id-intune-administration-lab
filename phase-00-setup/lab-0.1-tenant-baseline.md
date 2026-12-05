@@ -34,6 +34,6 @@ Opened a private browser window, went to myapps.microsoft.com and entered a user
 - **Entra Connect:** leftover setting with no synced users. I left it in place until the hybrid identity phase (Phase 6).
 - **Password-only sign-in:** will be fixed in Phase 2 (sign-in methods) and Phase 3 (Conditional Access).
 - **Authentication methods alert:** will be handled in Lab 2.2.
-
-## Interview line
-"I started by baselining the tenant: licensing, users, sync status and security gaps. Then I applied company branding, which also helps users recognize the real sign-in page."
+  
+## Outcome
+The tenant now has a documented baseline and a branded sign-in page. Security gaps found (password-only admin sign-in, leftover sync setting) are tracked for Phases 2, 3 and 6.
