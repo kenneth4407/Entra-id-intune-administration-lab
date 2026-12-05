@@ -31,5 +31,5 @@ Changes are tested on a test device first, never on a real user's laptop. A snap
 - The first disk was 32 GB, which is too small for Windows 11 with updates and apps. I resized it to 64 GB.
 - I chose Windows 11 Pro instead of the 90-day Enterprise evaluation, because the evaluation would expire before the Intune phase.
 
-## Interview line
-"I built a UEFI, Secure Boot and TPM 2.0 Windows 11 test device with a clean snapshot, so I can repeat enrollment and Autopilot tests safely."
+## Outcome
+A Windows 11 Pro test device with UEFI, Secure Boot and TPM 2.0 is ready, with a clean snapshot so enrollment and Autopilot tests can be repeated safely.
