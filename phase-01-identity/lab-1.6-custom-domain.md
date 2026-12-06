@@ -18,7 +18,7 @@ A custom domain makes sign-in names match the company brand. It must be proven (
 - All staff accounts use @ollybanks.live as their user principal name.
 
 ## Evidence
-![Domain names](screenshot/domain-names.png)
+![Domain names](screenshot/domain-dns-health.png)
 
 ## Outcome
 The custom domain is verified and primary for all staff sign-ins, and the onmicrosoft.com domain is kept as a fallback for emergency accounts.
