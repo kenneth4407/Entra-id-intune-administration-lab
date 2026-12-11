@@ -1,7 +1,7 @@
 # Lab 1.6 – Custom domain
 
 ## Scenario
-Staff should sign in as name@ollybanks.live (our company domain) instead of the default name@…onmicrosoft.com address.
+Staff should sign in as name@kennethsmart.tech (our company domain) instead of the default name@…onmicrosoft.com address.
 
 ## Why it matters
 A custom domain makes sign-in names match the company brand. It must be proven (verified) through DNS so nobody else can claim it. Emergency accounts stay on the onmicrosoft.com domain so they keep working even if the custom domain has problems.
