@@ -26,7 +26,7 @@ This project also covers every skill in the **SC-300: Microsoft Identity and Acc
 | Phase | Topic | Status |
 | --- | --- | --- |
 | 0 | Setup: [tenant baseline & branding](phase-00-setup/lab-0.1-tenant-baseline.md) · [naming standards](docs/naming-standards.md) · [test laptop VM](phase-00-setup/lab-0.3-test-laptop-vm.md) | Done |
-| 1 | Identity foundation: [bulk onboarding](phase-01-identity/lab-1.1-bulk-user-onboarding.md) · [dynamic groups](phase-01-identity/lab-1.2-dynamic-groups.md) · [group licensing](phase-01-identity/lab-1.3-group-based-licensing.md) | In progress |
+| 1 | Identity foundation: [bulk onboarding](phase-01-identity/lab-1.1-bulk-user-onboarding.md) · [dynamic groups](phase-01-identity/lab-1.2-dynamic-groups.md) · [group licensing](phase-01-identity/lab-1.3-group-based-licensing.md) · [joiner/mover/leaver](phase-01-identity/lab-1.4-joiner-mover-leaver.md) · [hardening](phase-01-identity/lab-1.5-harden-default-settings.md) · [custom domain](phase-01-identity/lab-1.6-custom-domain.md) · [custom attributes](phase-01-identity/lab-1.7-custom-security-attributes.md) | In progress |
 | 2 | Secure sign-in | Not started |
 | 3 | Conditional Access + ID Protection | Not started |
 | 4 | Privileged access (PIM) | Not started |
