@@ -14,7 +14,7 @@ A custom domain makes sign-in names match the company brand. It must be proven (
 
 - The domain was verified with a **TXT record** at the domain registrar.
 - **Not federated**: sign-in happens directly in Microsoft Entra ID (cloud authentication).
-- All staff accounts use @ollybanks.live as their user principal name.
+- All staff accounts use @kennethsmart.tech as their user principal name.
 
 ## Evidence
 ![Domain names](screenshot/domain-dns-health.png)
