@@ -46,10 +46,29 @@ All policies exclude **SG-CA-Exclude-BreakGlass** and are currently in **Report-
 - **CA008 closes the first-registration gap**: an attacker with only a stolen password can't register their own MFA device from outside the office; new joiners use a Temporary Access Pass.
 - **Before CA003 is turned On**, every admin must register a passkey (done for my account; pending for the second Global Admin).
 
+## Testing with What If
+Each policy was tested with the Conditional Access **What If** tool before being enabled (target: Office 365 Exchange Online).
+
+| # | Simulated sign-in | Expected | Result |
+| --- | --- | --- | --- |
+| 1 | Chloe (Sales), Canada, browser | CA001 | ✅ CA001 |
+| 2 | Admin account, Canada, browser | CA001 + CA003 | ✅ CA001 + CA003 |
+| 3 | Chloe, **Brazil**, browser | CA001 + CA004 **Block** | ✅ CA001 + CA004 Block |
+| 4 | Chloe, Canada, **Exchange ActiveSync** | CA001 + CA002 **Block** | ✅ CA001 + CA002 Block |
+| 5 | **bg-admin01**, Canada, browser | No policies | ✅ 0 policies (excluded from all) |
+
+## Troubleshooting I hit
+- **CA008 applied to a normal Outlook sign-in** in test 3. Its target was **All resources** instead of the user action **Register security information**, so it acted as a second MFA policy. Fixed before enabling; test 3 then showed only CA001 + CA004.
+- The HQ named location was not marked **trusted**, so CA008's "outside the office" exclusion would not have worked. Fixed.
+- What If shows "Classic policies are not evaluated": legacy per-user MFA is outside Conditional Access, another reason to migrate the two admins.
+
 ## Evidence
 ![Tenant properties](screenshot/tenant-properties.png)
 ![Conditional Access policies](screenshot/ca-policy-list.png)
 ![Named locations](screenshot/named-locations.png)
+![What If – blocked country](screenshot/whatif-blocked-country.png)
+![What If – legacy auth blocked](screenshot/whatif-legacy-blocked.png)
+![What If – break-glass excluded](screenshot/whatif-breakglass.png)
 
 ## Outcome
 An 8-policy Conditional Access baseline is built, documented and ready for testing, replacing a tenant where staff weren't required to use MFA at all.
