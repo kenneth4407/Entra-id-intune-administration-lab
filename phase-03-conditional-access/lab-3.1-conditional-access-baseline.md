@@ -10,9 +10,10 @@ Conditional Access decides, for every sign-in, who can access which app and what
 | Check | Found | Action |
 | --- | --- | --- |
 | Security defaults | **Disabled** – no MFA required for staff | Replaced with Conditional Access (below) |
-| Per-user MFA | 2 Global Admins Enforced | Keep until CA001 is On, then disable (Lab 2.6 plan) |
+| Per-user MFA | 2 Global Admins Enforced | **Disabled** after CA001 went On (see Enforcement) |
 | Elevated access for Azure resources | **On** for my admin account | **Turned off** – only for short, specific tasks |
-| Existing CA policy "Require Compliant Device" | Report-only, all users, **no break-glass exclusion** | Not enabled; flagged to the tenant owner; replaced later by CA009 (Phase 11) |
+| Existing CA policy "Require Compliant Device" | Report-only, all users, **no break-glass exclusion** | **Deleted** (restorable for 30 days); tenant owner informed; replaced later by CA009 (Phase 11) |
+
 
 ## Rollout rule (every policy)
 1. Exclude **SG-CA-Exclude-BreakGlass**
