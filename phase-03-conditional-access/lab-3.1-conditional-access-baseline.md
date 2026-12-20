@@ -62,6 +62,26 @@ Each policy was tested with the Conditional Access **What If** tool before being
 - The HQ named location was not marked **trusted**, so CA008's "outside the office" exclusion would not have worked. Fixed.
 - What If shows "Classic policies are not evaluated": legacy per-user MFA is outside Conditional Access, another reason to migrate the two admins.
 
+## Enforcement (phase 1: CA001 + CA002)
+
+I didn't switch everything on at once. I started with the two lowest-risk, highest-value policies, checked the sign-in logs, then moved the admins off legacy per-user MFA.
+
+| Step | What I did | Result |
+| --- | --- | --- |
+| 1 | CA001 (require MFA) and CA002 (block legacy auth): Report-only → **On** | Both live |
+| 2 | Test sign-in as Chloe Bennett | CA001 **Success**, CA002 **Not applied** (modern browser) |
+| 3 | Per-user MFA: **Enforced → Disabled** for both admins | All 4 admin accounts show *disabled* |
+| 4 | Admin sign-in after the change | Authentication Details: MFA satisfied by **Conditional Access**, not per-user MFA |
+
+**Still in Report-only and why:**
+- **CA003** (phish-resistant MFA for admins): one admin has no passkey registered yet, so turning it on now would lock him out.
+- **CA004** (country block): reviewing Report-only results for sign-ins from outside Canada/US first.
+- **CA005–CA008**: next rollout batch.
+
+![CA001 enforced on a user sign-in](screenshot/ca001-enforced-signin.png)
+![Per-user MFA disabled for admins](screenshot/per-user-mfa-after.png)
+![Admin MFA now satisfied by Conditional Access](screenshot/admin-mfa-from-ca.png)
+
 ## Evidence
 ![Tenant properties](screenshot/tenant-properties.png)
 ![Conditional Access policies](screenshot/ca-policy-list.png)
