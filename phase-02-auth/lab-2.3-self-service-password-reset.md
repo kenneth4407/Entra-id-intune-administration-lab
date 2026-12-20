@@ -24,6 +24,8 @@ SSPR cuts helpdesk tickets and gets users working again in minutes. Requiring tw
 ## Monitoring
 Password reset > Audit logs (Service: Self-service Password Management) records every step of the flow: user ID submitted, verification completed, password reset. It also records failed or cancelled attempts and every change an admin makes to the SSPR settings.
 
+> **Update:** SSPR was later widened from the Sales pilot to all users (see Lab 3.1, CA007 design note).
+
 ## Evidence
 ![SSPR properties](screenshot/sspr-properties-after.png)
 ![Verification step](screenshot/sspr-verification.png)
