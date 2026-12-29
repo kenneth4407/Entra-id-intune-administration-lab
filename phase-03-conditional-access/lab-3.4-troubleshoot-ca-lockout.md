@@ -26,14 +26,14 @@ To make it realistic, I first created the most common real-world cause on purpos
 ## Fix
 1. Set **CA900 → Off** first, not Delete, so the change could be undone in one click if I had picked the wrong policy.
 2. Waited about 15 minutes for the change to apply.
-3. Chloe signed in again: **Status: Success**, and CA900 no longer appeared on the Conditional Access tab (policies that are Off aren't evaluated).
+3. Chloe signed in again: **Status: Success**, CA001 **Success**, and CA900 now showed **Disabled** (a policy that is Off is still listed, but not enforced).
 4. Deleted CA900 once the fix was confirmed. It stays in **Deleted Policies** for 30 days.
 
 In a real tenant the fix is usually narrower: remove the wrong user or group from the policy, or exclude them, rather than turning off a policy that protects everyone else.
 
 ## How to read the results
 - **Status** (sign-in list) is the final verdict for the whole sign-in: Success, Failure or Interrupted.
-- **Conditional Access tab** shows what each policy decided: **Success** = the user met its requirement, **Failure** = the user didn't get through it, **Not Applied** = its conditions didn't match.
+- **Conditional Access tab** shows what each policy decided: **Success** = the user met its requirement, **Failure** = the user didn't get through it, **Not Applied** = its conditions didn't match, **Disabled** = the policy is Off.
 - A **Block** policy that works always shows **Failure**. You check a policy by comparing the result with its intent. An unexpected **Not Applied** usually means a scoping mistake.
 
 ## Troubleshooting guide: "I can't sign in"
