@@ -1,4 +1,4 @@
-Lab 1.4 – Joiner, mover, leaver (identity lifecycle)
+# Lab 1.4 – … – Joiner, mover, leaver (identity lifecycle)
 
 ## Scenario
 Three HR requests arrived on the same day: a new starter, an internal move and a leaver. Each had to be handled correctly and quickly.
