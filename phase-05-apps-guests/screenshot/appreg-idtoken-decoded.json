@@ -1,0 +1,22 @@
+{
+  "header": {
+    "typ": "JWT",
+    "alg": "RS256"
+  },
+  "payload": {
+    "aud": "7c75a91e-5bbe-4a95-af9d-70136246a254",
+    "iss": "https://login.microsoftonline.com/TENANT-ID/v2.0",
+    "iat": "1798751571  (2026-12-31 21:12:51 UTC)",
+    "nbf": "1798751571  (2026-12-31 21:12:51 UTC)",
+    "exp": "1798755471  (2026-12-31 22:17:51 UTC)",
+    "email": "mateo.garcia@kennethsmart.tech",
+    "name": "Mateo Garcia",
+    "preferred_username": "mateo.garcia@kennethsmart.tech",
+    "nonce": "12345",
+    "oid": "OBJECT-ID",
+    "tid": "TENANT-ID",
+    "sub": "(pairwise subject ID, removed)",
+    "ver": "2.0"
+  },
+  "signature": "(removed)"
+}
